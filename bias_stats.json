@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T00:25:34Z",
+ "generated_at": "2026-11-30T04:25:42Z",
  "min_samples": 100,
  "groups": {
   "AUDUSD|d1": {
@@ -19,18 +19,18 @@
    "enough_samples": false
   },
   "AUDUSD|h4": {
-   "n_logged": 82,
-   "n_resolved": 81,
+   "n_logged": 83,
+   "n_resolved": 82,
    "n_directional": 67,
-   "n_neutral": 14,
+   "n_neutral": 15,
    "hit_rate": 0.597,
    "hit_ci95": [
     0.477,
     0.706
    ],
-   "base_rate_always_one_side": 0.58,
-   "up_rate": 0.42,
-   "range_coverage": 0.852,
+   "base_rate_always_one_side": 0.585,
+   "up_rate": 0.415,
+   "range_coverage": 0.854,
    "enough_samples": false
   },
   "AUDUSD|w1": {
@@ -64,18 +64,18 @@
    "enough_samples": false
   },
   "EURUSD|h4": {
-   "n_logged": 82,
-   "n_resolved": 81,
-   "n_directional": 66,
+   "n_logged": 83,
+   "n_resolved": 82,
+   "n_directional": 67,
    "n_neutral": 15,
-   "hit_rate": 0.606,
+   "hit_rate": 0.612,
    "hit_ci95": [
-    0.485,
-    0.715
+    0.492,
+    0.72
    ],
-   "base_rate_always_one_side": 0.63,
-   "up_rate": 0.37,
-   "range_coverage": 0.802,
+   "base_rate_always_one_side": 0.634,
+   "up_rate": 0.366,
+   "range_coverage": 0.805,
    "enough_samples": false
   },
   "EURUSD|w1": {
@@ -109,18 +109,18 @@
    "enough_samples": false
   },
   "GBPUSD|h4": {
-   "n_logged": 82,
-   "n_resolved": 81,
-   "n_directional": 66,
+   "n_logged": 83,
+   "n_resolved": 82,
+   "n_directional": 67,
    "n_neutral": 15,
-   "hit_rate": 0.606,
+   "hit_rate": 0.612,
    "hit_ci95": [
-    0.485,
-    0.715
+    0.492,
+    0.72
    ],
-   "base_rate_always_one_side": 0.605,
-   "up_rate": 0.395,
-   "range_coverage": 0.889,
+   "base_rate_always_one_side": 0.61,
+   "up_rate": 0.39,
+   "range_coverage": 0.89,
    "enough_samples": false
   },
   "GBPUSD|w1": {
@@ -154,18 +154,18 @@
    "enough_samples": false
   },
   "USDCAD|h4": {
-   "n_logged": 82,
-   "n_resolved": 81,
+   "n_logged": 83,
+   "n_resolved": 82,
    "n_directional": 70,
-   "n_neutral": 11,
+   "n_neutral": 12,
    "hit_rate": 0.529,
    "hit_ci95": [
     0.413,
     0.641
    ],
-   "base_rate_always_one_side": 0.58,
-   "up_rate": 0.58,
-   "range_coverage": 0.864,
+   "base_rate_always_one_side": 0.585,
+   "up_rate": 0.585,
+   "range_coverage": 0.866,
    "enough_samples": false
   },
   "USDCAD|w1": {
@@ -199,18 +199,18 @@
    "enough_samples": false
   },
   "USDJPY|h4": {
-   "n_logged": 82,
-   "n_resolved": 81,
-   "n_directional": 40,
+   "n_logged": 83,
+   "n_resolved": 82,
+   "n_directional": 41,
    "n_neutral": 41,
-   "hit_rate": 0.45,
+   "hit_rate": 0.439,
    "hit_ci95": [
-    0.307,
-    0.602
+    0.299,
+    0.59
    ],
-   "base_rate_always_one_side": 0.543,
-   "up_rate": 0.543,
-   "range_coverage": 0.914,
+   "base_rate_always_one_side": 0.537,
+   "up_rate": 0.537,
+   "range_coverage": 0.915,
    "enough_samples": false
   },
   "USDJPY|w1": {
@@ -244,18 +244,18 @@
    "enough_samples": false
   },
   "XAUUSD|h4": {
-   "n_logged": 82,
-   "n_resolved": 81,
-   "n_directional": 76,
+   "n_logged": 83,
+   "n_resolved": 82,
+   "n_directional": 77,
    "n_neutral": 5,
-   "hit_rate": 0.566,
+   "hit_rate": 0.558,
    "hit_ci95": [
-    0.454,
-    0.671
+    0.447,
+    0.664
    ],
-   "base_rate_always_one_side": 0.58,
-   "up_rate": 0.42,
-   "range_coverage": 0.827,
+   "base_rate_always_one_side": 0.585,
+   "up_rate": 0.415,
+   "range_coverage": 0.829,
    "enough_samples": false
   },
   "XAUUSD|w1": {
@@ -274,18 +274,18 @@
    "enough_samples": false
   },
   "ALL|h4": {
-   "n_logged": 492,
-   "n_resolved": 486,
-   "n_directional": 385,
-   "n_neutral": 101,
+   "n_logged": 498,
+   "n_resolved": 492,
+   "n_directional": 389,
+   "n_neutral": 103,
    "hit_rate": 0.566,
    "hit_ci95": [
     0.516,
-    0.615
+    0.614
    ],
-   "base_rate_always_one_side": 0.545,
-   "up_rate": 0.455,
-   "range_coverage": 0.858,
+   "base_rate_always_one_side": 0.549,
+   "up_rate": 0.451,
+   "range_coverage": 0.86,
    "enough_samples": true
   },
   "ALL|d1": {
