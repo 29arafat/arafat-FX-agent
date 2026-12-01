@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T07:08:26Z",
+ "generated_at": "2026-12-01T08:08:25Z",
  "strategy_version": "v1-experimental",
- "running": 2,
+ "running": 4,
  "overall": {
   "trades": 24,
   "wins": 13,
