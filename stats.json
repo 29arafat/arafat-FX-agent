@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-02T13:59:01Z",
+ "generated_at": "2026-12-02T14:08:28Z",
  "strategy_version": "v1-experimental",
- "running": 7,
+ "running": 4,
  "overall": {
-  "trades": 25,
+  "trades": 28,
   "wins": 13,
-  "losses": 12,
-  "win_rate": 52.0,
-  "total_r": 17.0,
-  "expectancy": 0.68,
-  "profit_factor": 2.4166666666666665,
-  "max_drawdown_r": 10.0,
+  "losses": 15,
+  "win_rate": 46.42857142857143,
+  "total_r": 14.0,
+  "expectancy": 0.5,
+  "profit_factor": 1.9333333333333333,
+  "max_drawdown_r": 13.0,
   "avg_win_r": 2.230769230769231,
   "avg_loss_r": -1.0,
   "reliable": false,
@@ -18,14 +18,14 @@
  },
  "by_pair": {
   "XAUUSD": {
-   "trades": 25,
+   "trades": 28,
    "wins": 13,
-   "losses": 12,
-   "win_rate": 52.0,
-   "total_r": 17.0,
-   "expectancy": 0.68,
-   "profit_factor": 2.4166666666666665,
-   "max_drawdown_r": 10.0,
+   "losses": 15,
+   "win_rate": 46.42857142857143,
+   "total_r": 14.0,
+   "expectancy": 0.5,
+   "profit_factor": 1.9333333333333333,
+   "max_drawdown_r": 13.0,
    "avg_win_r": 2.230769230769231,
    "avg_loss_r": -1.0,
    "reliable": false,
@@ -34,14 +34,14 @@
  },
  "by_timeframe": {
   "H1": {
-   "trades": 16,
+   "trades": 19,
    "wins": 8,
-   "losses": 8,
-   "win_rate": 50.0,
-   "total_r": 11.0,
-   "expectancy": 0.6875,
-   "profit_factor": 2.375,
-   "max_drawdown_r": 7.0,
+   "losses": 11,
+   "win_rate": 42.10526315789473,
+   "total_r": 8.0,
+   "expectancy": 0.42105263157894735,
+   "profit_factor": 1.7272727272727273,
+   "max_drawdown_r": 10.0,
    "avg_win_r": 2.375,
    "avg_loss_r": -1.0,
    "reliable": false,
@@ -77,28 +77,28 @@
   }
  },
  "last_7d": {
-  "trades": 11,
+  "trades": 14,
   "wins": 1,
-  "losses": 10,
-  "win_rate": 9.090909090909092,
-  "total_r": -8.0,
-  "expectancy": -0.7272727272727273,
-  "profit_factor": 0.2,
-  "max_drawdown_r": 10.0,
+  "losses": 13,
+  "win_rate": 7.142857142857142,
+  "total_r": -11.0,
+  "expectancy": -0.7857142857142857,
+  "profit_factor": 0.15384615384615385,
+  "max_drawdown_r": 13.0,
   "avg_win_r": 2.0,
   "avg_loss_r": -1.0,
   "reliable": false,
   "ambiguous": 0
  },
  "last_30d": {
-  "trades": 22,
+  "trades": 25,
   "wins": 10,
-  "losses": 12,
-  "win_rate": 45.45454545454545,
-  "total_r": 11.0,
-  "expectancy": 0.5,
-  "profit_factor": 1.9166666666666667,
-  "max_drawdown_r": 10.0,
+  "losses": 15,
+  "win_rate": 40.0,
+  "total_r": 8.0,
+  "expectancy": 0.32,
+  "profit_factor": 1.5333333333333334,
+  "max_drawdown_r": 13.0,
   "avg_win_r": 2.3,
   "avg_loss_r": -1.0,
   "reliable": false,
@@ -204,6 +204,18 @@
   {
    "t": "2026-12-01T13:00:00Z",
    "r": 17.0
+  },
+  {
+   "t": "2026-12-02T14:00:00Z",
+   "r": 16.0
+  },
+  {
+   "t": "2026-12-02T14:00:00Z",
+   "r": 15.0
+  },
+  {
+   "t": "2026-12-02T14:00:00Z",
+   "r": 14.0
   }
  ]
 }
