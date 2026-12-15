@@ -1077,9 +1077,9 @@
    "score": 5,
    "confirmed": false,
    "opened_at": "2026-12-15T01:00:00Z",
-   "status": "Running",
-   "closed_at": null,
-   "result_r": 0,
+   "status": "SL",
+   "closed_at": "2026-12-15T05:00:00Z",
+   "result_r": -1.0,
    "ambiguous": false,
    "entry_valid_until": 3676.32,
    "parts": {
@@ -1093,7 +1093,7 @@
    "strategy_version": "v1-experimental",
    "concurrent": 1,
    "notified_open": true,
-   "notified_close": null
+   "notified_close": false
   },
   {
    "id": "SIG-20261215-04",
@@ -1136,11 +1136,11 @@
   "ee4a5230b477": 1794012469061305000,
   "3e2ab40f64d2": 1793973763942633000
  },
- "last_check": "2026-12-15T04:08:26Z",
+ "last_check": "2026-12-15T05:08:17Z",
  "pairs": {
   "XAUUSD": {
    "d1_trend": "SELL",
-   "last_candle": "2026-12-15T04:00:00Z",
+   "last_candle": "2026-12-15T05:00:00Z",
    "running_signal": true
   }
  },
