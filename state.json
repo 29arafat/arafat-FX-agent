@@ -1387,9 +1387,9 @@
    "score": 5,
    "confirmed": false,
    "opened_at": "2026-12-17T07:00:00Z",
-   "status": "Running",
-   "closed_at": null,
-   "result_r": 0,
+   "status": "SL",
+   "closed_at": "2026-12-17T18:00:00Z",
+   "result_r": -1.0,
    "ambiguous": false,
    "entry_valid_until": 3676.85,
    "parts": {
@@ -1403,7 +1403,7 @@
    "strategy_version": "v1-experimental",
    "concurrent": 0,
    "notified_open": true,
-   "notified_close": null
+   "notified_close": false
   },
   {
    "id": "SIG-20261217-02",
@@ -1418,9 +1418,9 @@
    "score": 5,
    "confirmed": false,
    "opened_at": "2026-12-17T08:00:00Z",
-   "status": "Running",
-   "closed_at": null,
-   "result_r": 0,
+   "status": "SL",
+   "closed_at": "2026-12-17T18:00:00Z",
+   "result_r": -1.0,
    "ambiguous": false,
    "entry_valid_until": 3677.08,
    "parts": {
@@ -1434,7 +1434,7 @@
    "strategy_version": "v1-experimental",
    "concurrent": 1,
    "notified_open": true,
-   "notified_close": null
+   "notified_close": false
   },
   {
    "id": "SIG-20261217-03",
@@ -1449,9 +1449,9 @@
    "score": 7,
    "confirmed": true,
    "opened_at": "2026-12-17T09:00:00Z",
-   "status": "Running",
-   "closed_at": null,
-   "result_r": 0,
+   "status": "SL",
+   "closed_at": "2026-12-17T18:00:00Z",
+   "result_r": -1.0,
    "ambiguous": false,
    "entry_valid_until": 3674.4,
    "parts": {
@@ -1465,7 +1465,7 @@
    "strategy_version": "v1-experimental",
    "concurrent": 2,
    "notified_open": true,
-   "notified_close": null
+   "notified_close": false
   }
  ],
  "errors": {
@@ -1477,11 +1477,11 @@
   "ee4a5230b477": 1794012469061305000,
   "3e2ab40f64d2": 1793973763942633000
  },
- "last_check": "2026-12-17T17:08:25Z",
+ "last_check": "2026-12-17T18:08:34Z",
  "pairs": {
   "XAUUSD": {
    "d1_trend": "SELL",
-   "last_candle": "2026-12-17T17:00:00Z",
+   "last_candle": "2026-12-17T18:00:00Z",
    "running_signal": true
   }
  },
