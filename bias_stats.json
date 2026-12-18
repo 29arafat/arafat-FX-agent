@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T08:25:28Z",
+ "generated_at": "2026-12-18T12:25:35Z",
  "min_samples": 100,
  "groups": {
   "AUDUSD|d1": {
@@ -19,17 +19,17 @@
    "enough_samples": false
   },
   "AUDUSD|h4": {
-   "n_logged": 166,
-   "n_resolved": 165,
-   "n_directional": 138,
+   "n_logged": 167,
+   "n_resolved": 166,
+   "n_directional": 139,
    "n_neutral": 27,
-   "hit_rate": 0.587,
+   "hit_rate": 0.583,
    "hit_ci95": [
-    0.504,
-    0.666
+    0.5,
+    0.661
    ],
-   "base_rate_always_one_side": 0.582,
-   "up_rate": 0.418,
+   "base_rate_always_one_side": 0.584,
+   "up_rate": 0.416,
    "range_coverage": 0.867,
    "enough_samples": true
   },
@@ -64,18 +64,18 @@
    "enough_samples": false
   },
   "EURUSD|h4": {
-   "n_logged": 166,
-   "n_resolved": 165,
+   "n_logged": 167,
+   "n_resolved": 166,
    "n_directional": 132,
-   "n_neutral": 33,
+   "n_neutral": 34,
    "hit_rate": 0.576,
    "hit_ci95": [
     0.49,
     0.657
    ],
-   "base_rate_always_one_side": 0.606,
-   "up_rate": 0.394,
-   "range_coverage": 0.824,
+   "base_rate_always_one_side": 0.608,
+   "up_rate": 0.392,
+   "range_coverage": 0.825,
    "enough_samples": true
   },
   "EURUSD|w1": {
@@ -109,18 +109,18 @@
    "enough_samples": false
   },
   "GBPUSD|h4": {
-   "n_logged": 166,
-   "n_resolved": 165,
-   "n_directional": 132,
+   "n_logged": 167,
+   "n_resolved": 166,
+   "n_directional": 133,
    "n_neutral": 33,
-   "hit_rate": 0.606,
+   "hit_rate": 0.602,
    "hit_ci95": [
-    0.521,
-    0.685
+    0.517,
+    0.681
    ],
-   "base_rate_always_one_side": 0.594,
-   "up_rate": 0.406,
-   "range_coverage": 0.891,
+   "base_rate_always_one_side": 0.59,
+   "up_rate": 0.41,
+   "range_coverage": 0.892,
    "enough_samples": true
   },
   "GBPUSD|w1": {
@@ -154,18 +154,18 @@
    "enough_samples": false
   },
   "USDCAD|h4": {
-   "n_logged": 166,
-   "n_resolved": 165,
+   "n_logged": 167,
+   "n_resolved": 166,
    "n_directional": 130,
-   "n_neutral": 35,
+   "n_neutral": 36,
    "hit_rate": 0.531,
    "hit_ci95": [
     0.445,
     0.614
    ],
-   "base_rate_always_one_side": 0.594,
-   "up_rate": 0.594,
-   "range_coverage": 0.885,
+   "base_rate_always_one_side": 0.596,
+   "up_rate": 0.596,
+   "range_coverage": 0.886,
    "enough_samples": true
   },
   "USDCAD|w1": {
@@ -199,18 +199,18 @@
    "enough_samples": false
   },
   "USDJPY|h4": {
-   "n_logged": 166,
-   "n_resolved": 165,
+   "n_logged": 167,
+   "n_resolved": 166,
    "n_directional": 114,
-   "n_neutral": 51,
+   "n_neutral": 52,
    "hit_rate": 0.535,
    "hit_ci95": [
     0.444,
     0.624
    ],
-   "base_rate_always_one_side": 0.576,
-   "up_rate": 0.576,
-   "range_coverage": 0.885,
+   "base_rate_always_one_side": 0.578,
+   "up_rate": 0.578,
+   "range_coverage": 0.886,
    "enough_samples": true
   },
   "USDJPY|w1": {
@@ -244,18 +244,18 @@
    "enough_samples": false
   },
   "XAUUSD|h4": {
-   "n_logged": 166,
-   "n_resolved": 165,
-   "n_directional": 132,
+   "n_logged": 167,
+   "n_resolved": 166,
+   "n_directional": 133,
    "n_neutral": 33,
-   "hit_rate": 0.515,
+   "hit_rate": 0.519,
    "hit_ci95": [
-    0.431,
-    0.599
+    0.435,
+    0.602
    ],
-   "base_rate_always_one_side": 0.57,
-   "up_rate": 0.43,
-   "range_coverage": 0.848,
+   "base_rate_always_one_side": 0.572,
+   "up_rate": 0.428,
+   "range_coverage": 0.849,
    "enough_samples": true
   },
   "XAUUSD|w1": {
@@ -274,14 +274,14 @@
    "enough_samples": false
   },
   "ALL|h4": {
-   "n_logged": 996,
-   "n_resolved": 990,
-   "n_directional": 778,
-   "n_neutral": 212,
-   "hit_rate": 0.559,
+   "n_logged": 1002,
+   "n_resolved": 996,
+   "n_directional": 781,
+   "n_neutral": 215,
+   "hit_rate": 0.558,
    "hit_ci95": [
-    0.524,
-    0.594
+    0.523,
+    0.593
    ],
    "base_rate_always_one_side": 0.53,
    "up_rate": 0.47,
