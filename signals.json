@@ -1,5 +1,32 @@
 [
  {
+  "id": "SIG-20261221-01",
+  "pair": "XAUUSD",
+  "direction": "SELL",
+  "entry": 3657.29,
+  "tp": 3593.29,
+  "sl": 3689.29,
+  "rr": "1:2",
+  "timeframe": "H1",
+  "score": 5,
+  "confirmed": false,
+  "opened_at": "2026-12-21T04:00:00Z",
+  "status": "Running",
+  "closed_at": null,
+  "result_r": 0,
+  "ambiguous": false,
+  "entry_valid_until": 3653.71,
+  "strategy_version": "v1-experimental",
+  "parts": {
+   "clear_trend": true,
+   "pullback_zone": true,
+   "confirmation": false,
+   "no_opposing_level": false,
+   "rsi_state": true
+  },
+  "risk_atr": 2.24
+ },
+ {
   "id": "SIG-20261220-01",
   "pair": "XAUUSD",
   "direction": "SELL",
