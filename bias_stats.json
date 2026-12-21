@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T23:48:47Z",
+ "generated_at": "2026-12-21T00:25:43Z",
  "min_samples": 100,
  "groups": {
   "AUDUSD|d1": {
@@ -19,7 +19,7 @@
    "enough_samples": false
   },
   "AUDUSD|h4": {
-   "n_logged": 168,
+   "n_logged": 169,
    "n_resolved": 168,
    "n_directional": 139,
    "n_neutral": 29,
@@ -64,7 +64,7 @@
    "enough_samples": false
   },
   "EURUSD|h4": {
-   "n_logged": 168,
+   "n_logged": 169,
    "n_resolved": 168,
    "n_directional": 134,
    "n_neutral": 34,
@@ -109,7 +109,7 @@
    "enough_samples": false
   },
   "GBPUSD|h4": {
-   "n_logged": 168,
+   "n_logged": 169,
    "n_resolved": 168,
    "n_directional": 135,
    "n_neutral": 33,
@@ -154,7 +154,7 @@
    "enough_samples": false
   },
   "USDCAD|h4": {
-   "n_logged": 168,
+   "n_logged": 169,
    "n_resolved": 168,
    "n_directional": 131,
    "n_neutral": 37,
@@ -199,7 +199,7 @@
    "enough_samples": false
   },
   "USDJPY|h4": {
-   "n_logged": 168,
+   "n_logged": 169,
    "n_resolved": 168,
    "n_directional": 114,
    "n_neutral": 54,
@@ -244,7 +244,7 @@
    "enough_samples": false
   },
   "XAUUSD|h4": {
-   "n_logged": 168,
+   "n_logged": 169,
    "n_resolved": 168,
    "n_directional": 135,
    "n_neutral": 33,
@@ -274,7 +274,7 @@
    "enough_samples": false
   },
   "ALL|h4": {
-   "n_logged": 1008,
+   "n_logged": 1014,
    "n_resolved": 1008,
    "n_directional": 788,
    "n_neutral": 220,
