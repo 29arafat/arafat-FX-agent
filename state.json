@@ -1621,6 +1621,68 @@
    "concurrent": 2,
    "notified_open": true,
    "notified_close": null
+  },
+  {
+   "id": "SIG-20261224-01",
+   "key": "XAUUSD|H1|1798070400000000000",
+   "pair": "XAUUSD",
+   "direction": "SELL",
+   "entry": 3616.82,
+   "tp": 3579.55,
+   "sl": 3635.46,
+   "rr": "1:2",
+   "timeframe": "H1",
+   "score": 7,
+   "confirmed": true,
+   "opened_at": "2026-12-24T00:00:00Z",
+   "status": "Running",
+   "closed_at": null,
+   "result_r": 0,
+   "ambiguous": false,
+   "entry_valid_until": 3613.71,
+   "parts": {
+    "clear_trend": true,
+    "pullback_zone": true,
+    "confirmation": true,
+    "no_opposing_level": false,
+    "rsi_state": true
+   },
+   "risk_atr": 1.5,
+   "strategy_version": "v1-experimental",
+   "concurrent": 1,
+   "notified_open": false,
+   "notified_close": null
+  },
+  {
+   "id": "SIG-20261224-02",
+   "key": "XAUUSD|H4|1798070400000000000",
+   "pair": "XAUUSD",
+   "direction": "SELL",
+   "entry": 3616.82,
+   "tp": 3537.29,
+   "sl": 3656.59,
+   "rr": "1:2",
+   "timeframe": "H4",
+   "score": 5,
+   "confirmed": false,
+   "opened_at": "2026-12-24T00:00:00Z",
+   "status": "Running",
+   "closed_at": null,
+   "result_r": 0,
+   "ambiguous": false,
+   "entry_valid_until": 3610.19,
+   "parts": {
+    "clear_trend": true,
+    "pullback_zone": true,
+    "confirmation": false,
+    "no_opposing_level": false,
+    "rsi_state": true
+   },
+   "risk_atr": 1.5,
+   "strategy_version": "v1-experimental",
+   "concurrent": 1,
+   "notified_open": false,
+   "notified_close": null
   }
  ],
  "errors": {
@@ -1632,11 +1694,11 @@
   "ee4a5230b477": 1794012469061305000,
   "3e2ab40f64d2": 1793973763942633000
  },
- "last_check": "2026-12-23T23:32:02Z",
+ "last_check": "2026-12-24T00:05:42Z",
  "pairs": {
   "XAUUSD": {
    "d1_trend": "SELL",
-   "last_candle": "2026-12-23T23:00:00Z",
+   "last_candle": "2026-12-24T00:00:00Z",
    "running_signal": true
   }
  },
