@@ -1683,6 +1683,37 @@
    "concurrent": 1,
    "notified_open": true,
    "notified_close": null
+  },
+  {
+   "id": "SIG-20261224-03",
+   "key": "XAUUSD|H1|1798074000000000000",
+   "pair": "XAUUSD",
+   "direction": "SELL",
+   "entry": 3612.53,
+   "tp": 3575.93,
+   "sl": 3630.83,
+   "rr": "1:2",
+   "timeframe": "H1",
+   "score": 7,
+   "confirmed": true,
+   "opened_at": "2026-12-24T01:00:00Z",
+   "status": "Running",
+   "closed_at": null,
+   "result_r": 0,
+   "ambiguous": false,
+   "entry_valid_until": 3609.48,
+   "parts": {
+    "clear_trend": true,
+    "pullback_zone": true,
+    "confirmation": true,
+    "no_opposing_level": false,
+    "rsi_state": true
+   },
+   "risk_atr": 1.5,
+   "strategy_version": "v1-experimental",
+   "concurrent": 2,
+   "notified_open": false,
+   "notified_close": null
   }
  ],
  "errors": {
@@ -1694,11 +1725,11 @@
   "ee4a5230b477": 1794012469061305000,
   "3e2ab40f64d2": 1793973763942633000
  },
- "last_check": "2026-12-24T00:08:31Z",
+ "last_check": "2026-12-24T01:08:26Z",
  "pairs": {
   "XAUUSD": {
    "d1_trend": "SELL",
-   "last_candle": "2026-12-24T00:00:00Z",
+   "last_candle": "2026-12-24T01:00:00Z",
    "running_signal": true
   }
  },
