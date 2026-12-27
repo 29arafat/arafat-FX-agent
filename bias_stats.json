@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T16:25:38Z",
+ "generated_at": "2026-12-27T20:25:34Z",
  "min_samples": 100,
  "groups": {
   "AUDUSD|d1": {
-   "n_logged": 33,
+   "n_logged": 34,
    "n_resolved": 33,
    "n_directional": 31,
    "n_neutral": 2,
@@ -34,7 +34,7 @@
    "enough_samples": true
   },
   "AUDUSD|w1": {
-   "n_logged": 6,
+   "n_logged": 7,
    "n_resolved": 5,
    "n_directional": 4,
    "n_neutral": 1,
@@ -49,7 +49,7 @@
    "enough_samples": false
   },
   "EURUSD|d1": {
-   "n_logged": 33,
+   "n_logged": 34,
    "n_resolved": 33,
    "n_directional": 33,
    "n_neutral": 0,
@@ -79,7 +79,7 @@
    "enough_samples": true
   },
   "EURUSD|w1": {
-   "n_logged": 6,
+   "n_logged": 7,
    "n_resolved": 5,
    "n_directional": 5,
    "n_neutral": 0,
@@ -94,7 +94,7 @@
    "enough_samples": false
   },
   "GBPUSD|d1": {
-   "n_logged": 33,
+   "n_logged": 34,
    "n_resolved": 33,
    "n_directional": 32,
    "n_neutral": 1,
@@ -124,7 +124,7 @@
    "enough_samples": true
   },
   "GBPUSD|w1": {
-   "n_logged": 6,
+   "n_logged": 7,
    "n_resolved": 5,
    "n_directional": 5,
    "n_neutral": 0,
@@ -139,7 +139,7 @@
    "enough_samples": false
   },
   "USDCAD|d1": {
-   "n_logged": 33,
+   "n_logged": 34,
    "n_resolved": 33,
    "n_directional": 28,
    "n_neutral": 5,
@@ -169,7 +169,7 @@
    "enough_samples": true
   },
   "USDCAD|w1": {
-   "n_logged": 6,
+   "n_logged": 7,
    "n_resolved": 5,
    "n_directional": 5,
    "n_neutral": 0,
@@ -184,7 +184,7 @@
    "enough_samples": false
   },
   "USDJPY|d1": {
-   "n_logged": 33,
+   "n_logged": 34,
    "n_resolved": 33,
    "n_directional": 31,
    "n_neutral": 2,
@@ -214,7 +214,7 @@
    "enough_samples": true
   },
   "USDJPY|w1": {
-   "n_logged": 6,
+   "n_logged": 7,
    "n_resolved": 5,
    "n_directional": 5,
    "n_neutral": 0,
@@ -229,7 +229,7 @@
    "enough_samples": false
   },
   "XAUUSD|d1": {
-   "n_logged": 33,
+   "n_logged": 34,
    "n_resolved": 33,
    "n_directional": 27,
    "n_neutral": 6,
@@ -259,7 +259,7 @@
    "enough_samples": true
   },
   "XAUUSD|w1": {
-   "n_logged": 6,
+   "n_logged": 7,
    "n_resolved": 5,
    "n_directional": 4,
    "n_neutral": 1,
@@ -289,7 +289,7 @@
    "enough_samples": true
   },
   "ALL|d1": {
-   "n_logged": 198,
+   "n_logged": 204,
    "n_resolved": 198,
    "n_directional": 182,
    "n_neutral": 16,
@@ -304,7 +304,7 @@
    "enough_samples": true
   },
   "ALL|w1": {
-   "n_logged": 36,
+   "n_logged": 42,
    "n_resolved": 30,
    "n_directional": 28,
    "n_neutral": 2,
