@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:08:21Z",
+ "generated_at": "2026-12-28T15:08:35Z",
  "strategy_version": "v1-experimental",
  "running": 9,
  "overall": {
@@ -77,13 +77,13 @@
   }
  },
  "last_7d": {
-  "trades": 12,
-  "wins": 8,
+  "trades": 11,
+  "wins": 7,
   "losses": 4,
-  "win_rate": 66.66666666666666,
-  "total_r": 12.0,
-  "expectancy": 1.0,
-  "profit_factor": 4.0,
+  "win_rate": 63.63636363636363,
+  "total_r": 10.0,
+  "expectancy": 0.9090909090909091,
+  "profit_factor": 3.5,
   "max_drawdown_r": 4.0,
   "avg_win_r": 2.0,
   "avg_loss_r": -1.0,
