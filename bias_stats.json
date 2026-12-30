@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T12:25:39Z",
+ "generated_at": "2026-12-30T16:04:40Z",
  "min_samples": 100,
  "groups": {
   "AUDUSD|d1": {
@@ -19,18 +19,18 @@
    "enough_samples": false
   },
   "AUDUSD|h4": {
-   "n_logged": 213,
-   "n_resolved": 212,
-   "n_directional": 157,
+   "n_logged": 214,
+   "n_resolved": 213,
+   "n_directional": 158,
    "n_neutral": 55,
-   "hit_rate": 0.58,
+   "hit_rate": 0.576,
    "hit_ci95": [
-    0.501,
-    0.654
+    0.498,
+    0.65
    ],
-   "base_rate_always_one_side": 0.566,
-   "up_rate": 0.434,
-   "range_coverage": 0.896,
+   "base_rate_always_one_side": 0.563,
+   "up_rate": 0.437,
+   "range_coverage": 0.897,
    "enough_samples": true
   },
   "AUDUSD|w1": {
@@ -64,17 +64,17 @@
    "enough_samples": false
   },
   "EURUSD|h4": {
-   "n_logged": 213,
-   "n_resolved": 212,
-   "n_directional": 169,
+   "n_logged": 214,
+   "n_resolved": 213,
+   "n_directional": 170,
    "n_neutral": 43,
-   "hit_rate": 0.58,
+   "hit_rate": 0.576,
    "hit_ci95": [
-    0.505,
-    0.652
+    0.501,
+    0.648
    ],
-   "base_rate_always_one_side": 0.608,
-   "up_rate": 0.392,
+   "base_rate_always_one_side": 0.606,
+   "up_rate": 0.394,
    "range_coverage": 0.84,
    "enough_samples": true
   },
@@ -109,18 +109,18 @@
    "enough_samples": false
   },
   "GBPUSD|h4": {
-   "n_logged": 213,
-   "n_resolved": 212,
-   "n_directional": 167,
+   "n_logged": 214,
+   "n_resolved": 213,
+   "n_directional": 168,
    "n_neutral": 45,
-   "hit_rate": 0.605,
+   "hit_rate": 0.601,
    "hit_ci95": [
-    0.529,
-    0.676
+    0.526,
+    0.672
    ],
-   "base_rate_always_one_side": 0.594,
-   "up_rate": 0.406,
-   "range_coverage": 0.901,
+   "base_rate_always_one_side": 0.592,
+   "up_rate": 0.408,
+   "range_coverage": 0.897,
    "enough_samples": true
   },
   "GBPUSD|w1": {
@@ -154,18 +154,18 @@
    "enough_samples": false
   },
   "USDCAD|h4": {
-   "n_logged": 213,
-   "n_resolved": 212,
-   "n_directional": 150,
+   "n_logged": 214,
+   "n_resolved": 213,
+   "n_directional": 151,
    "n_neutral": 62,
-   "hit_rate": 0.54,
+   "hit_rate": 0.536,
    "hit_ci95": [
-    0.46,
-    0.618
+    0.457,
+    0.614
    ],
-   "base_rate_always_one_side": 0.566,
-   "up_rate": 0.566,
-   "range_coverage": 0.892,
+   "base_rate_always_one_side": 0.563,
+   "up_rate": 0.563,
+   "range_coverage": 0.887,
    "enough_samples": true
   },
   "USDCAD|w1": {
@@ -199,17 +199,17 @@
    "enough_samples": false
   },
   "USDJPY|h4": {
-   "n_logged": 213,
-   "n_resolved": 212,
-   "n_directional": 152,
+   "n_logged": 214,
+   "n_resolved": 213,
+   "n_directional": 153,
    "n_neutral": 60,
-   "hit_rate": 0.526,
+   "hit_rate": 0.523,
    "hit_ci95": [
-    0.447,
-    0.604
+    0.444,
+    0.6
    ],
-   "base_rate_always_one_side": 0.571,
-   "up_rate": 0.571,
+   "base_rate_always_one_side": 0.568,
+   "up_rate": 0.568,
    "range_coverage": 0.901,
    "enough_samples": true
   },
@@ -244,17 +244,17 @@
    "enough_samples": false
   },
   "XAUUSD|h4": {
-   "n_logged": 213,
-   "n_resolved": 212,
-   "n_directional": 170,
+   "n_logged": 214,
+   "n_resolved": 213,
+   "n_directional": 171,
    "n_neutral": 42,
-   "hit_rate": 0.535,
+   "hit_rate": 0.532,
    "hit_ci95": [
-    0.46,
-    0.609
+    0.457,
+    0.605
    ],
-   "base_rate_always_one_side": 0.575,
-   "up_rate": 0.425,
+   "base_rate_always_one_side": 0.573,
+   "up_rate": 0.427,
    "range_coverage": 0.854,
    "enough_samples": true
   },
@@ -274,18 +274,18 @@
    "enough_samples": false
   },
   "ALL|h4": {
-   "n_logged": 1278,
-   "n_resolved": 1272,
-   "n_directional": 965,
+   "n_logged": 1284,
+   "n_resolved": 1278,
+   "n_directional": 971,
    "n_neutral": 307,
-   "hit_rate": 0.562,
+   "hit_rate": 0.558,
    "hit_ci95": [
-    0.53,
-    0.593
+    0.527,
+    0.589
    ],
-   "base_rate_always_one_side": 0.535,
-   "up_rate": 0.465,
-   "range_coverage": 0.881,
+   "base_rate_always_one_side": 0.534,
+   "up_rate": 0.466,
+   "range_coverage": 0.879,
    "enough_samples": true
   },
   "ALL|d1": {
