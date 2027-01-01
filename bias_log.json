@@ -38012,7 +38012,14 @@
   "lo": 3495.92,
   "hi": 3657.46,
   "R": 80.768,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 3575.87518,
+  "move_r": -0.01,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": true
  },
  {
   "id": "EURUSD|h4|1798748735",
@@ -38053,7 +38060,14 @@
   "lo": 1.04818,
   "hi": 1.06092,
   "R": 0.006367,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 1.05418,
+  "move_r": -0.058,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": true
  },
  {
   "id": "GBPUSD|h4|1798748735",
@@ -38094,7 +38108,14 @@
   "lo": 1.2605,
   "hi": 1.27446,
   "R": 0.006982,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 1.26681,
+  "move_r": -0.096,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": true
  },
  {
   "id": "USDJPY|h4|1798748735",
@@ -38135,7 +38156,14 @@
   "lo": 162.241,
   "hi": 163.655,
   "R": 0.7073,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 162.97522,
+  "move_r": 0.038,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": true,
+  "correct": true
  },
  {
   "id": "AUDUSD|h4|1798748735",
@@ -38176,7 +38204,14 @@
   "lo": 0.64302,
   "hi": 0.65226,
   "R": 0.004624,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 0.64716,
+  "move_r": -0.104,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": true
  },
  {
   "id": "USDCAD|h4|1798748735",
@@ -38217,7 +38252,14 @@
   "lo": 1.43993,
   "hi": 1.45253,
   "R": 0.006301,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 1.4467,
+  "move_r": 0.075,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": true,
+  "correct": true
  },
  {
   "id": "XAUUSD|h4|1798763129",
@@ -38810,7 +38852,14 @@
   "lo": 3566.25,
   "hi": 3585.65,
   "R": 9.702,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 3575.87518,
+  "move_r": -0.008,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": null
  },
  {
   "id": "EURUSD|h4|1798820739",
@@ -38827,7 +38876,14 @@
   "lo": 1.05276,
   "hi": 1.05562,
   "R": 0.001431,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 1.05418,
+  "move_r": -0.007,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": true
  },
  {
   "id": "GBPUSD|h4|1798820739",
@@ -38844,7 +38900,14 @@
   "lo": 1.2646,
   "hi": 1.26996,
   "R": 0.002683,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 1.26681,
+  "move_r": -0.175,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": true
  },
  {
   "id": "USDJPY|h4|1798820739",
@@ -38861,7 +38924,14 @@
   "lo": 162.703,
   "hi": 163.253,
   "R": 0.2751,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 162.97522,
+  "move_r": -0.01,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": false,
+  "correct": false
  },
  {
   "id": "AUDUSD|h4|1798820739",
@@ -38878,7 +38948,14 @@
   "lo": 0.64614,
   "hi": 0.64816,
   "R": 0.001011,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 0.64716,
+  "move_r": 0.01,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": true,
+  "correct": false
  },
  {
   "id": "USDCAD|h4|1798820739",
@@ -38895,6 +38972,13 @@
   "lo": 1.44469,
   "hi": 1.44869,
   "R": 0.002005,
-  "status": "Pending"
+  "status": "Resolved",
+  "end_price": 1.4467,
+  "move_r": 0.005,
+  "in_range": true,
+  "breach_up": false,
+  "breach_down": false,
+  "up": true,
+  "correct": true
  }
 ]
